@@ -1,0 +1,88 @@
+.about-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px 48px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  max-width: 360px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-icon { font-size: 56px; margin-bottom: 4px; }
+
+.about-appname {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.about-version {
+  font-size: 13px;
+  color: #aeaeb2;
+  margin-top: -4px;
+}
+
+.about-divider {
+  width: 100%;
+  height: 1px;
+  background: #f2f2f7;
+  margin: 12px 0;
+}
+
+.about-author { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+
+.about-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.about-cert {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0a84ff;
+  background: #e8f0fe;
+  padding: 3px 12px;
+  border-radius: 20px;
+}
+
+.about-fb {
+  font-size: 13px;
+  color: #1877f2;
+  text-decoration: none;
+  margin-top: 2px;
+}
+
+.about-fb:hover { text-decoration: underline; }
+
+.about-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.about-badge {
+  font-size: 12px;
+  color: #3a3a3c;
+  background: #f2f2f7;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.about-copy {
+  font-size: 11px;
+  color: #c7c7cc;
+  margin-top: 8px;
+}
